@@ -38,6 +38,10 @@ Designed for students and interview preparation.
 
 Contributions and suggestions are always welcome!
 
-🔗 **Connect**
+---
 
-[LinkedIn](https://www.linkedin.com/in/hammad-salehin/)
+## 🔗 Connect
+
+**[LinkedIn →](https://www.linkedin.com/in/hammad-salehin/)**  
+Connect with me for collaborations, projects, or discussions!
+
