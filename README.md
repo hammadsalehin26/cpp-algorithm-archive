@@ -37,7 +37,3 @@ Each algorithm is optimized for readability and performance.
 Designed for students and interview preparation.
 
 Contributions and suggestions are always welcome!
-
-🔗 **Connect**
-
-[LinkedIn](https://www.linkedin.com/in/hammad-salehin/)
